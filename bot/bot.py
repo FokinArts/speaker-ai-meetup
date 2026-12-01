@@ -14,8 +14,8 @@ from typing import Any
 
 
 SKILLS_URL = "https://github.com/FokinArts/speaker-ai-meetup"
-WORKFLOW_URL = "https://github.com/FokinArts/speaker-ai-meetup/blob/main/docs/meetup-speaker-ai/toolkit/workflow.md"
-ROOM_SKILL_URL = "https://github.com/FokinArts/speaker-ai-meetup/tree/main/docs/meetup-speaker-ai/toolkit/skills/rehearse-the-room"
+WORKFLOW_URL = "https://github.com/FokinArts/speaker-ai-meetup/blob/main/workflow.md"
+ROOM_SKILL_URL = "https://github.com/FokinArts/speaker-ai-meetup/blob/main/skills/rehearse-the-room/SKILL.md"
 CLAIM = "«Мы внедрили ИИ в разработку и повысили качество»"
 INTRO = (
     "Учебная заявка:\n"
